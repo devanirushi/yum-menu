@@ -104,8 +104,8 @@ details .body p{margin:0;color:var(--muted)}
   </header>
 
   <div class="tabs" role="tablist" aria-label="Menu sections">
-    <button role="tab" id="t-w1" aria-selected="true" aria-controls="p-w1">This week 7 to 13 Dec</button>
-    <button role="tab" id="t-w2" aria-selected="false" aria-controls="p-w2">Next week 14 to 20 Dec</button>
+    <button role="tab" id="t-w1" aria-selected="true" aria-controls="p-w1">This week 14 to 20 Dec</button>
+    <button role="tab" id="t-w2" aria-selected="false" aria-controls="p-w2">Next week 21 to 27 Dec</button>
     <button role="tab" id="t-rec" aria-selected="false" aria-controls="p-rec">Recipes</button>
     <button type="button" class="printbtn" id="printbtn" title="Prints the tab you are looking at. Choose Save as PDF in the print window.">Print or save as PDF</button>
   </div>
@@ -116,10 +116,10 @@ details .body p{margin:0;color:var(--muted)}
 
   <section class="note">
     <h2>How the week works</h2>
-    <p>Menus run Monday to Sunday and arrive by Friday night for the following week, so you can order on the weekend. The two tabs cover Monday 7 to Sunday 13 December and Monday 14 to Sunday 20 December.</p>
+    <p>Menus run Monday to Sunday and arrive by Friday night for the following week, so you can order on the weekend. The two tabs cover Monday 14 to Sunday 20 December and Monday 21 to Sunday 27 December.</p>
     <h2 style="margin-top:14px">Good to know</h2>
     <p>Every plate is built to be filling. New dishes have a recipe in the Recipes tab; dishes you already make do not.</p>
-    <p class="fine" style="margin-top:10px">Protein is a rough estimate for Rushi / Dipali. A plan for the week, not a rule.</p>
+    <p class="fine" style="margin-top:10px">Protein is a rough estimate for one adult plate. A plan for the week, not a rule.</p>
   </section>
 </div>
 
@@ -139,33 +139,6 @@ details .body p{margin:0;color:var(--muted)}
 
   /* ---------- menu data ---------- */
   var W2 = [
-    {"d": "Mon", "n": "7", "t": "Kerala vegetable stew with paneer, amaranth and sprouted moong salad", "p": "A mild white coconut stew with peas, carrots and beans.", "tag": "South Indian", "pr": "42 / 32", "low": "Low spice: black pepper and ginger only.", "fill": "Plenty of paneer, a scoop of amaranth and the sprouts beside it.", "rec": "stew"},
-    {"d": "Tue", "n": "8", "t": "Quinoa enchilada bake with rajma, paneer, green sauce and cashew crema", "p": "Baked in layers, so no tortillas to roll.", "tag": "Mexican", "cls": "mex", "pr": "46 / 34", "low": "Low spice: coriander, capsicum and lime in the sauce, no chilli.", "fill": "Rajma and paneer together, with a big kachumber.", "rec": "enchilada"},
-    {"d": "Wed", "n": "9", "t": "Ringna no olo with green garlic, small juwar rotlo, moong dal, yogurt and paneer", "p": "Smoky roasted brinjal with winter green garlic.", "tag": "Gujarati", "cls": "guj", "pr": "42 / 32", "low": "Low spice: green garlic and coriander for flavour. Green chilli on the side.", "fill": "A full bowl of dal, yogurt and seared paneer beside the olo."},
-    {"d": "Thu", "n": "10", "t": "Vietnamese lemongrass tofu bowl with quick-pickled carrot, herbs and peanuts", "p": "Golden tofu in lemongrass (lili cha) and garlic, over quinoa with crisp cucumber and cabbage.", "tag": "Vietnamese (new)", "pr": "44 / 33", "low": "Low spice: no chilli in the marinade. Sliced chilli at the table.", "fill": "A generous portion of tofu, with quinoa, peanuts and a bowl of yogurt on the side.", "rec": "lemongrass"},
-    {"d": "Fri", "n": "11", "t": "Instant Pot palak chole with paneer tikka, quinoa and beet-carrot salad", "p": "Your chole, with palak stirred in at the end.", "tag": "Indian", "pr": "48 / 36", "low": "Low spice: cumin, coriander and ginger.", "fill": "Chole and paneer together, with quinoa and the salad."},
-    {"d": "Sat", "n": "12", "out": true, "t": "Lunch out", "p": "Nothing to cook."},
-    {"d": "Sun", "n": "13", "t": "Lemon-herb paneer souvlaki bowl with roasted vegetables, chickpea salad and tzatziki", "p": "Greek-style paneer, quick to sear in a pan.", "tag": "Mediterranean", "pr": "47 / 35", "low": "Low spice: oregano, lemon and garlic.", "fill": "Paneer, chickpeas and tzatziki over amaranth.", "rec": "souvlaki"}
-  ];
-  var D2 = [
-    {"d": "Mon", "n": "7", "t": "Red pumpkin-moong soup with paneer cubes", "p": "Light and warm. Eat early.", "m": "Protein about 20 g."},
-    {"d": "Wed", "n": "9", "t": "Palak-toor dal with steamed amaranth", "p": "Mild and easy to digest. Eat early.", "m": "Protein about 20 g."},
-    {"d": "Fri", "n": "11", "t": "Samo (barnyard millet) khichdi with moong, peas and yogurt", "p": "Soft and gluten-free. Eat early.", "m": "Protein about 20 g."}
-  ];
-  var X2 = [
-    {"tag": "Italian", "t": "Zucchini lasagna with paneer and cashew white sauce", "p": "Your own recipe. Lauki works if there is no zucchini.", "m": "Protein about 44 / 33 g."},
-    {"tag": "Indian", "t": "Maragi (rajma) in coconut milk with rice and a big salad", "p": "Your own recipe. Add paneer to make it filling.", "m": "Protein about 42 / 32 g."},
-    {"tag": "Indonesian-Asian", "t": "Satay tofu with peanut sauce and cauliflower rice", "p": "Mild and creamy.", "m": "Protein about 45 / 34 g.", "rec": "satay"}
-  ];
-  var L2 = [
-    ["Vegetables and greens (for four; check the fridge first)", ["Palak, 1.5 kg", "Carrot, 1.5 kg", "Cucumber, 1.5 kg", "Tomatoes, 1.5 kg", "Onions, 1.5 kg", "Cabbage, 1", "Cauliflower, 1", "Capsicum, 10", "Zucchini, 500 g (swap: lauki)", "Large brinjal for olo, 1.5 kg; small brinjal, 300 g", "Green peas, 750 g", "French beans, 400 g", "Beetroot, 500 g", "Red pumpkin, 600 g", "Green garlic, 300 g", "Coriander, 6 bunches", "Mint, 2 bunches", "Lemongrass (lili cha), 2 bunches", "Ginger, 200 g", "Curry leaves", "Lemon, 16"]],
-    ["Grains and flours", ["Quinoa, 1 kg", "Amaranth, 500 g", "Juwar flour, 500 g", "Samo (barnyard millet), 250 g", "No wheat flour. Check packs."]],
-    ["Protein", ["Paneer, 2.8 kg (buy in three lots)", "Firm tofu, 900 g (swap: paneer)", "Kabuli chana, 700 g", "Rajma, 350 g", "Whole moong, 300 g; split moong, 600 g; toor dal, 200 g", "Peanuts, 250 g; cashews, 200 g", "Pumpkin, hemp and sesame seeds"]],
-    ["Dairy and oils", ["Thick yogurt, 3.5 kg (buy in two lots)", "Ghee and olive oil", "Coconut milk, 3 tins (short ingredient list) or 2 fresh coconuts", "Milk for tea"]],
-    ["Pantry", ["Cumin, turmeric, coriander powder, hing, black pepper, cloves, cinnamon, salt", "Dried oregano", "Black olives", "Gluten-free tamari (label must say gluten-free)"]]
-  ];
-
-  var W3 = [
  {
   "d": "Mon",
   "n": "14",
@@ -243,7 +216,7 @@ details .body p{margin:0;color:var(--muted)}
   "rec": "adai"
  }
 ];
-  var D3 = [
+  var D2 = [
  {
   "d": "Mon",
   "n": "14",
@@ -294,7 +267,7 @@ details .body p{margin:0;color:var(--muted)}
   "m": "Protein about 15 to 20 g."
  }
 ];
-  var X3 = [
+  var X2 = [
  {
   "tag": "Asian",
   "t": "Kung pao tofu with quinoa and steamed broccoli",
@@ -315,7 +288,7 @@ details .body p{margin:0;color:var(--muted)}
   "m": "A filling swap for any day."
  }
 ];
-  var L3 = [
+  var L2 = [
  [
   "Vegetables and greens (for a full house; check the fridge first)",
   [
@@ -392,8 +365,213 @@ details .body p{margin:0;color:var(--muted)}
 ];
 
 
+  var W3 = [
+ {
+  "d": "Mon",
+  "n": "21",
+  "t": "Methi-paneer in cashew gravy with sprouted moong salad and quinoa",
+  "p": "Winter methi in a creamy white gravy.",
+  "tag": "Indian",
+  "pr": "45",
+  "low": "Low spice: no chilli in the gravy, only a pinch of black pepper.",
+  "fill": "Paneer, sprouts and quinoa together, with a little ghee.",
+  "rec": "methipaneer"
+ },
+ {
+  "d": "Tue",
+  "n": "22",
+  "t": "Cauliflower-walnut tacos with rajma and paneer in juwar tortillas, cashew crema and kachumber",
+  "p": "Taco day. Everyone fills their own.",
+  "tag": "Mexican",
+  "cls": "mex",
+  "pr": "38",
+  "low": "Low spice: a mild salsa. Hot sauce on the side.",
+  "fill": "Rajma and paneer in every taco, with plenty of kachumber.",
+  "rec": "tacos"
+ },
+ {
+  "d": "Wed",
+  "n": "23",
+  "t": "Korean soft tofu stew with quinoa and sesame greens",
+  "p": "Warm and light. Paneer cubes work if soft tofu is hard to find.",
+  "tag": "Korean",
+  "pr": "38",
+  "low": "Low spice: sweet paprika instead of Korean chilli.",
+  "fill": "A deep bowl of tofu over quinoa, with pumpkin seeds on top.",
+  "rec": "tofustew"
+ },
+ {
+  "d": "Thu",
+  "n": "24",
+  "t": "Winter undhiyu with juwar-methi muthiya, moong dal and a paneer-sprouts side",
+  "p": "The Gujarati meal of the week. Prep the vegetables on Wednesday evening.",
+  "tag": "Gujarati",
+  "cls": "guj",
+  "pr": "45",
+  "low": "Low spice: green chilli on the side.",
+  "fill": "A full bowl of dal and the paneer-sprouts beside the undhiyu."
+ },
+ {
+  "d": "Fri",
+  "n": "25",
+  "t": "Gado-gado: steamed vegetables, seared tofu, sprouts and warm peanut sauce",
+  "p": "A new Indonesian dish for Christmas Day. Swap it if you fancy something else.",
+  "tag": "Indonesian (new)",
+  "pr": "36",
+  "low": "Low spice: no chilli in the sauce.",
+  "fill": "A generous portion of tofu and plenty of peanut sauce.",
+  "rec": "gadogado"
+ },
+ {
+  "d": "Sat",
+  "n": "26",
+  "t": "Kung pao tofu with quinoa and cucumber-cabbage salad",
+  "p": "Your own recipe, kept mild. Skip it if lunch is out.",
+  "tag": "Chinese-style",
+  "pr": "38",
+  "low": "Low spice: leave out the dried chilli. Ginger and a little gluten-free tamari.",
+  "fill": "Tofu, peanuts and quinoa, with the salad."
+ },
+ {
+  "d": "Sun",
+  "n": "27",
+  "t": "Mediterranean bowl: baked falafel, hummus, quinoa tabbouleh, tzatziki and paneer",
+  "p": "Soak the chickpeas on Saturday.",
+  "tag": "Mediterranean",
+  "pr": "45",
+  "low": "Low spice: lemon and herbs, no chilli.",
+  "fill": "Falafel, hummus and paneer in one bowl."
+ }
+];
+  var D3 = [
+ {
+  "d": "Mon",
+  "n": "21",
+  "t": "Carrot-ginger moong soup with paneer cubes",
+  "p": "Light and warm.",
+  "m": "Protein about 20 g."
+ },
+ {
+  "d": "Wed",
+  "n": "23",
+  "t": "Lauki-methi dal with steamed amaranth and kachumber",
+  "p": "Mild and easy to digest.",
+  "m": "Protein about 18 g."
+ },
+ {
+  "d": "Fri",
+  "n": "25",
+  "t": "Soft quinoa-moong khichdi with ghee and thick yogurt",
+  "p": "Soft and simple after lunch.",
+  "m": "Protein about 20 g."
+ }
+];
+  var X3 = [
+ {
+  "tag": "Italian",
+  "t": "Moong-dal pizza with paneer and vegetables",
+  "p": "Kids can top their own.",
+  "m": "Protein about 35 g."
+ },
+ {
+  "tag": "Indian",
+  "t": "Paneer tikka kati rolls in juwar tortillas",
+  "p": "Easy to eat and mild.",
+  "m": "Protein about 40 g.",
+  "rec": "tortilla"
+ },
+ {
+  "tag": "Mediterranean",
+  "t": "Tofu shakshuka with hummus",
+  "p": "A warm tomato pan dish.",
+  "m": "Protein about 38 g."
+ }
+];
+  var L3 = [
+ [
+  "Vegetables and greens (for a full house; check the fridge first)",
+  [
+   "Methi, 10 bunches",
+   "Palak, 2 kg",
+   "Coriander, 10 bunches",
+   "Mint, 2 bunches",
+   "Curry leaves",
+   "Cauliflower, 6",
+   "Carrot, 3 kg",
+   "Cabbage, 2",
+   "French beans, 1 kg",
+   "Beetroot, 4",
+   "Cucumber, 3 kg",
+   "Tomatoes, 4 kg",
+   "Capsicum, 1 kg",
+   "Lauki, 2 kg",
+   "Sweet potato, 1 kg",
+   "Green peas, 800 g",
+   "Surti papdi, 1.2 kg",
+   "Lilva, 600 g",
+   "Tuver, 600 g",
+   "Small brinjal, 800 g",
+   "Raw banana, 4",
+   "Ratalu (purple yam), 600 g (swap: sweet potato)",
+   "Green garlic, 600 g",
+   "Spring onion, 4 bunches",
+   "Zucchini, 4 (or thin sweet potato)",
+   "Ginger, 300 g",
+   "Garlic, 300 g",
+   "Onions, 3 kg",
+   "Lemon, 24",
+   "Coconut, 4"
+  ]
+ ],
+ [
+  "Grains and flours",
+  [
+   "Quinoa, 3 kg",
+   "Amaranth, 800 g",
+   "Juwar flour, 1.4 kg",
+   "No wheat flour. Check packs."
+  ]
+ ],
+ [
+  "Protein",
+  [
+   "Paneer, 4.4 kg (buy in three lots)",
+   "Firm tofu, 3 kg (swap: paneer)",
+   "Soft tofu, 800 g (swap: paneer)",
+   "Rajma, 800 g",
+   "Kabuli chana, 800 g",
+   "Split moong, 1.6 kg; whole moong, 800 g",
+   "Toor dal, 600 g",
+   "Walnuts, 500 g; cashews, 600 g",
+   "Unsalted peanuts, 300 g, or plain peanut butter (peanuts only)",
+   "Pumpkin and sesame seeds; tahini"
+  ]
+ ],
+ [
+  "Dairy and oils",
+  [
+   "Thick yogurt, 7 kg (buy in three lots)",
+   "Ghee, 750 g",
+   "Olive oil, 1 litre",
+   "Coconut milk, 400 ml (short ingredient list)",
+   "Milk for tea"
+  ]
+ ],
+ [
+  "Pantry",
+  [
+   "Cumin, turmeric, coriander powder, black pepper, salt, mustard seeds",
+   "Hing (check it has no wheat flour)",
+   "Sweet paprika, dried oregano, kasuri methi",
+   "Tamarind; black olives",
+   "Gluten-free tamari (label must say gluten-free)"
+  ]
+ ]
+];
+
   /* ---------- recipes (new dishes only; serves 2) ---------- */
   var R = [
+    {"id": "gadogado", "t": "Gado-gado with seared tofu", "n": "For two; multiply by four for a full house. Swap: paneer for the tofu.", "i": ["300 g firm tofu, pressed and sliced", "2 cups vegetables: French beans, carrot, cabbage, cauliflower", "1 small sweet potato, boiled and sliced", "A handful of moong sprouts, steamed 2 minutes; cucumber slices", "Sauce: 4 tbsp plain peanut butter, 1 tsp tamarind pulp, juice of half a lemon, 1 tsp gluten-free tamari, a little grated ginger and garlic, warm water", "Olive oil, salt, roasted peanuts, coriander"], "s": ["Steam the beans, carrot, cabbage and cauliflower until just tender, about 5 minutes.", "Sear the tofu in olive oil until golden on both sides.", "Warm the sauce ingredients gently, adding water until it pours.", "Arrange the vegetables, sweet potato, sprouts, cucumber and tofu on a big plate.", "Pour the warm sauce over the top and finish with peanuts and coriander."]},
     {"id": "tagine", "t": "Moroccan chickpea tagine", "n": "For two; triple for a full house. Swap: any soft vegetable.", "i": ["1 cup boiled chickpeas", "1 carrot, 1 small sweet potato, 2 tomatoes, 1 onion", "Ginger, a little garlic, ghee", "1 tsp cumin, 1 tsp coriander powder, a pinch each of cinnamon and turmeric, salt", "Lemon, coriander, paneer cubes, yogurt, cooked amaranth"], "s": ["Saute the onion, ginger and garlic in ghee, then add the spices.", "Add the carrot, sweet potato, tomato, chickpeas, 1 cup water and salt.", "Instant Pot for 8 to 10 minutes.", "Finish with lemon and coriander. Serve on amaranth with paneer and yogurt."]},
     {"id": "lemongrass", "t": "Vietnamese lemongrass tofu bowl", "n": "For two; double for four. Swap: paneer if there is no firm tofu.", "i": ["400 g firm tofu, pressed and sliced", "2 stalks lemongrass (lili cha), soft inner part, very finely chopped", "3 garlic cloves, 1 tsp grated ginger", "1 tbsp gluten-free tamari, 2 tbsp olive oil", "1 carrot and 1 cucumber in thin strips, juice of 2 lemons, salt", "Cooked quinoa, shredded cabbage, mint, coriander, roasted peanuts"], "s": ["Mix the lemongrass, garlic, ginger, tamari and half the oil. Coat the tofu and rest 20 minutes.", "Toss the carrot and cucumber with the lemon juice and a pinch of salt, and leave to pickle.", "Sear the tofu in the rest of the oil until golden, about 3 minutes a side.", "Build the bowl: quinoa, cabbage, pickled vegetables, tofu, herbs and peanuts. Spoon the pickling juice over the top."]},
     {"id": "methipaneer", "t": "Methi-paneer in cashew gravy", "n": "For two; double for four.", "i": ["10 cashews", "2 cups chopped methi", "Onion, garlic, ginger", "Ghee", "Paneer cubes", "Salt"], "s": ["Soak the cashews and grind smooth.", "Saute onion, garlic and ginger in ghee, add the methi. If bitter, salt it first, rest 10 minutes and squeeze.", "Add cashew paste, water and paneer. Simmer 5 minutes."]},
@@ -448,28 +626,28 @@ details .body p{margin:0;color:var(--muted)}
     });
     return d;
   }
-  var GU = [['green garlic','લીલું લસણ'],['pumpkin','કોળું'],['sweet potato','શક્કરિયાં'],['papdi','સુરતી પાપડી'],['brinjal','રીંગણ'],['coconut','નાળિયેર'],['capsicum','સિમલા મરચાં'],['cauliflower','ફૂલકોબી'],['zucchini','ઝુકીની'],['french beans','ફણસી'],['carrot','ગાજર'],['beet','બીટ'],['palak','પાલક'],['cucumber','કાકડી'],['tomato','ટામેટાં'],['onion','ડુંગળી'],['cabbage','કોબી'],['peas','વટાણા'],['tuver','તુવેર'],['lilva','લીલવા'],['sprout','ફણગાવેલા કઠોળ'],['lemon','લીંબુ'],['lime','લીંબુ'],['ginger','આદુ'],['garlic','લસણ'],['coriander','કોથમીર'],['mint','ફુદીનો'],['basil','તુલસી/બેસિલ'],['curry leaves','મીઠો લીમડો'],['avocado','એવોકાડો'],['lauki','દૂધી'],['mushroom','મશરૂમ'],['broccoli','બ્રોકલી'],['methi','મેથી'],['spring onion','લીલી ડુંગળી']];
+  var GU = [['green garlic','લીલું લસણ'],['raw banana','કાચાં કેળાં'],['ratalu','રતાળુ'],['pumpkin','કોળું'],['sweet potato','શક્કરિયાં'],['papdi','સુરતી પાપડી'],['brinjal','રીંગણ'],['coconut','નાળિયેર'],['capsicum','સિમલા મરચાં'],['cauliflower','ફૂલકોબી'],['zucchini','ઝુકીની'],['french beans','ફણસી'],['carrot','ગાજર'],['beet','બીટ'],['palak','પાલક'],['cucumber','કાકડી'],['tomato','ટામેટાં'],['onion','ડુંગળી'],['cabbage','કોબી'],['peas','વટાણા'],['tuver','તુવેર'],['lilva','લીલવા'],['sprout','ફણગાવેલા કઠોળ'],['lemon','લીંબુ'],['lime','લીંબુ'],['ginger','આદુ'],['garlic','લસણ'],['coriander','કોથમીર'],['mint','ફુદીનો'],['basil','તુલસી/બેસિલ'],['curry leaves','મીઠો લીમડો'],['avocado','એવોકાડો'],['lauki','દૂધી'],['mushroom','મશરૂમ'],['broccoli','બ્રોકલી'],['methi','મેથી'],['spring onion','લીલી ડુંગળી']];
   /* vendor list: one row per vegetable, grams editable. Gujarati copied, English for reading only */
   function vendorItems(groups) {
     var out = [], seen = {};
     groups.forEach(function (g) {
       if (!/Vegetables/.test(g[0])) return;
       g[1].forEach(function (it) {
-        var low = it.toLowerCase().replace(/spring onion/g, 'springonion').replace(/green garlic/g, 'greengarlic');
+        var low = it.replace(/\(.*?\)/g, '').toLowerCase().replace(/spring onion/g, 'sprgonyon').replace(/green garlic/g, 'grngarlyc');
         var hits = [];
         GU.forEach(function (p) {
-          var k = p[0] === 'spring onion' ? 'springonion' : p[0] === 'green garlic' ? 'greengarlic' : p[0];
+          var k = p[0] === 'spring onion' ? 'sprgonyon' : p[0] === 'green garlic' ? 'grngarlyc' : p[0];
           if (low.indexOf(k) > -1 && !seen[p[1]]) { seen[p[1]] = 1; hits.push(p); }
         });
         hits.forEach(function (p) {
           var g0 = /coriander|mint|basil|curry|methi|ginger|garlic|lemon|lime/.test(p[0]) ? 100 : /palak|spring/.test(p[0]) ? 250 : 500;
           var m = hits.length === 1 && it.match(/(\d+(?:\.\d+)?)\s*(kg|g)\b/i);
           if (m) g0 = Math.round(parseFloat(m[1]) * (/kg/i.test(m[2]) ? 1000 : 1));
-          var pc = /avocado|cauliflower|lauki|broccoli|lemon|lime|capsicum|coconut|beet|zucchini/.test(p[0]);
+          var pc = /avocado|raw banana|cabbage|cauliflower|lauki|broccoli|lemon|lime|capsicum|coconut|beet|zucchini/.test(p[0]);
           var c = hits.length === 1 && !m && it.match(/,\s*(\d+)\b/);
           var bn = it.match(/(\d+)\s*bunch/i);
           if (bn) { out.push({ gu: p[1], en: p[0].replace(/^./, function (c3) { return c3.toUpperCase(); }), u: 'b', g: parseInt(bn[1], 10), on: true }); return; }
-          out.push({ gu: p[1], en: p[0].replace(/^./, function (c2) { return c2.toUpperCase(); }), u: pc ? 'n' : 'g', g: pc ? (c ? parseInt(c[1], 10) : (/lemon|lime/.test(p[0]) ? 6 : 1)) : g0, on: true });
+          out.push({ gu: p[1], en: p[0].replace(/^./, function (c2) { return c2.toUpperCase(); }), u: pc && !m ? 'n' : 'g', g: pc && !m ? (c ? parseInt(c[1], 10) : (/lemon|lime/.test(p[0]) ? 6 : 1)) : g0, on: true });
         });
       });
     });
@@ -550,8 +728,8 @@ details .body p{margin:0;color:var(--muted)}
     panel.appendChild(h('div', null, [h('h2', { text: 'Shopping list' }), h('p', { class: 'sub', text: 'Tap to tick off. Choose organic or pesticide-free where you can. Check jars and cans: no added sugar, no seed oils, no gums in the coconut milk.' }), listEl(lists, key)]));
   }
 
-  week(document.getElementById('p-w1'), 'Monday 7 to Sunday 13 December', 'This week', 'Protein shown as Rushi / Dipali for the plate.', W2, X2, L2, 'dm-w4', D2);
-  week(document.getElementById('p-w2'), 'Monday 14 to Sunday 20 December', 'Next week', 'A full house: seven lunches and seven early dinners, Saturday cooked at home. Protein is for one big adult plate. Boil the chickpeas and rajma on Sunday.', W3, X3, L3, 'dm-w5', D3);
+  week(document.getElementById('p-w1'), 'Monday 14 to Sunday 20 December', 'This week', 'A full house: seven lunches and seven early dinners, Saturday cooked at home. Protein is for one big adult plate.', W2, X2, L2, 'dm-w5', D2);
+  week(document.getElementById('p-w2'), 'Monday 21 to Sunday 27 December', 'Next week', 'A full house: seven lunches at home. Same food for the kids, with chilli on the side. Cook dals and stews in two batches if the pot is small. Buy fresh food in three lots: Sunday 20, Wednesday 23 and Friday 25.', W3, X3, L3, 'dm-w6', D3);
 
   var rec = document.getElementById('p-rec');
   rec.appendChild(h('div', null, [h('h2', { text: 'Recipes for the new dishes' }), h('p', { class: 'sub', text: 'Quantities are for two. Dishes you already make are not listed. These are starting points, so taste and adjust.' })]));
