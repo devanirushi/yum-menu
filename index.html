@@ -104,8 +104,8 @@ details .body p{margin:0;color:var(--muted)}
   </header>
 
   <div class="tabs" role="tablist" aria-label="Menu sections">
-    <button role="tab" id="t-w1" aria-selected="true" aria-controls="p-w1">This week 14 to 20 Dec</button>
-    <button role="tab" id="t-w2" aria-selected="false" aria-controls="p-w2">Next week 21 to 27 Dec</button>
+    <button role="tab" id="t-w1" aria-selected="true" aria-controls="p-w1">This week 21 to 27 Dec</button>
+    <button role="tab" id="t-w2" aria-selected="false" aria-controls="p-w2">Next week 28 Dec to 3 Jan</button>
     <button role="tab" id="t-rec" aria-selected="false" aria-controls="p-rec">Recipes</button>
     <button type="button" class="printbtn" id="printbtn" title="Prints the tab you are looking at. Choose Save as PDF in the print window.">Print or save as PDF</button>
   </div>
@@ -570,7 +570,217 @@ details .body p{margin:0;color:var(--muted)}
 ];
 
   /* ---------- recipes (new dishes only; serves 2) ---------- */
+  var W4 = [
+ {
+  "d": "Mon",
+  "n": "28",
+  "t": "Goan coconut curry with tofu, paneer and winter vegetables, cauliflower rice and kachumber",
+  "p": "Creamy and warm, coconut and ginger carry the flavour.",
+  "tag": "Goan",
+  "pr": "36",
+  "low": "Low spice: no chilli. Ginger and coconut only.",
+  "fill": "Tofu and paneer together, with ghee and coconut."
+ },
+ {
+  "d": "Tue",
+  "n": "29",
+  "t": "Mexican stuffed capsicum with rajma, quinoa and paneer, mild salsa and cashew crema",
+  "p": "A full plate, with a corn-cucumber salad on the side.",
+  "tag": "Mexican (new)",
+  "pr": "35",
+  "low": "Low spice: salsa with no chilli. Hot sauce on the side.",
+  "fill": "Rajma, paneer and quinoa inside, cashew crema on top.",
+  "cls": "mex",
+  "rec": "stuffedcap"
+ },
+ {
+  "d": "Wed",
+  "n": "30",
+  "t": "Gujarati thali: bharela ringna, tuver-lilva dal, juwar rotlo, sprouted moong salad and thin kadhi",
+  "p": "The Gujarati meal of the week. Ponk on the side if you find it.",
+  "tag": "Gujarati",
+  "pr": "38",
+  "low": "Low spice: green chilli on the side.",
+  "fill": "Dal, sprouts and kadhi together, with rotlo.",
+  "cls": "guj",
+  "rec": "bharela"
+ },
+ {
+  "d": "Thu",
+  "n": "31",
+  "t": "New Year's Eve: baked paneer tikka, creamy palak-rajma dal, cauliflower-pea pulao, mint raita and beetroot-carrot salad",
+  "p": "A little special. Baked, not fried.",
+  "tag": "Indian, festive",
+  "pr": "45",
+  "low": "Low spice: tikka in yogurt, ginger, lemon and kasuri methi. No chilli powder.",
+  "fill": "Paneer tikka and the dal, with raita."
+ },
+ {
+  "d": "Fri",
+  "n": "1",
+  "t": "New Year's Day: ginger-tamari tofu donburi on quinoa with sesame greens and quick-pickled cucumber",
+  "p": "A Japanese-style rice bowl, made with quinoa. Something new and fun.",
+  "tag": "Japanese (new)",
+  "pr": "37",
+  "low": "Low spice: no chilli. Ginger and sesame. Gluten-free tamari only.",
+  "fill": "Tofu and a few paneer cubes over quinoa, with greens.",
+  "rec": "donburi"
+ },
+ {
+  "d": "Sat",
+  "n": "2",
+  "t": "Kerala vegetable stew with paneer on amaranth, with sprouted moong",
+  "p": "Cooked at home. Gentle, creamy and white.",
+  "tag": "South Indian",
+  "pr": "38",
+  "low": "Low spice: black pepper and curry leaves only.",
+  "fill": "Paneer in the stew, sprouts on the side.",
+  "rec": "stew"
+ },
+ {
+  "d": "Sun",
+  "n": "3",
+  "t": "Tofu scramble brunch plate with moong-quinoa cheela, pea-coriander mash and roasted tomatoes",
+  "p": "A savoury brunch. Soak the moong in the morning.",
+  "tag": "Brunch",
+  "pr": "40",
+  "low": "Low spice: turmeric and black pepper.",
+  "fill": "Tofu and cheela together. Swap: paneer bhurji.",
+  "rec": "cheela"
+ }
+];
+  var D4 = [
+ {
+  "d": "Mon",
+  "n": "28",
+  "t": "Beetroot-carrot soup with ginger and a few paneer cubes",
+  "p": "Light and warm.",
+  "m": "Protein about 20 g."
+ },
+ {
+  "d": "Wed",
+  "n": "30",
+  "t": "Vegetable-moong dal soup with a spoon of ghee and steamed amaranth",
+  "p": "Light and filling.",
+  "m": "Protein about 18 g."
+ },
+ {
+  "d": "Fri",
+  "n": "1",
+  "t": "Mild vegetable-tofu clear soup with ginger and tamari, and a small bowl of quinoa",
+  "p": "Asian style, very mild.",
+  "m": "Protein about 20 g."
+ }
+];
+  var X4 = [
+ {
+  "tag": "Indian",
+  "t": "Moong-dal pizza with paneer, olives and vegetables",
+  "p": "Kids and grown-ups both like it.",
+  "m": "A filling swap for any day."
+ },
+ {
+  "tag": "Middle Eastern",
+  "t": "Tofu shakshuka with hummus",
+  "p": "Warm tomato sauce, tofu instead of eggs.",
+  "m": "A filling swap for any day."
+ },
+ {
+  "tag": "Thai",
+  "t": "Mild satay tofu with quinoa and cucumber salad",
+  "p": "Creamy peanut sauce, no sugar.",
+  "m": "A filling swap for any day.",
+  "rec": "satay"
+ }
+];
+  var L4 = [
+ [
+  "Vegetables and greens (check the fridge first; buy in two lots, Sun 27 and Thu 31)",
+  [
+   "Palak, 1.5 kg",
+   "Methi, 2 bunches",
+   "Coriander, 5 bunches",
+   "Mint, 2 bunches",
+   "Curry leaves",
+   "Capsicum, 5 large",
+   "Tomatoes, 2.5 kg",
+   "Cucumbers, 1.5 kg",
+   "Carrots, 1.5 kg",
+   "Beetroot, 4",
+   "Cabbage, 1 medium",
+   "Cauliflower, 3",
+   "Broccoli, 2 (or more palak)",
+   "French beans, 500 g",
+   "Peas, 500 g",
+   "Sweet corn, 3 cobs",
+   "Radish, 3",
+   "Baby brinjal, 800 g",
+   "Lilva and tuver, 700 g together",
+   "Sweet potato, 400 g",
+   "Raw banana, 2",
+   "Ponk, 300 g, if you find it",
+   "Onions, 1.5 kg",
+   "Ginger, 200 g",
+   "Garlic, 2 heads",
+   "Green garlic, 200 g",
+   "Lemons, 12",
+   "Fresh coconut, 1",
+   "Spring onions, 3 bunches"
+  ]
+ ],
+ [
+  "Grains and flours",
+  [
+   "Quinoa, 1.5 kg",
+   "Amaranth, 400 g",
+   "Juwar flour, 500 g",
+   "Besan, 100 g (kadhi only)"
+  ]
+ ],
+ [
+  "Protein",
+  [
+   "Paneer, 2 kg (two lots)",
+   "Firm tofu, 2 kg",
+   "Rajma, 500 g",
+   "Whole moong, 500 g (sprouts)",
+   "Split moong, 400 g",
+   "Toor dal, 250 g",
+   "Kabuli chana, 250 g",
+   "Cashews, 400 g",
+   "Walnuts, 150 g",
+   "Pumpkin seeds, 150 g",
+   "Sesame seeds, 100 g",
+   "Tahini, 1 jar",
+   "Unsalted peanuts, 150 g, or plain peanut butter"
+  ]
+ ],
+ [
+  "Dairy and oils",
+  [
+   "Thick yogurt, 3 kg (two lots)",
+   "Ghee, 750 g (check stock)",
+   "Olive oil, 1 L",
+   "Coconut milk, 800 ml",
+   "Toasted sesame oil, small bottle",
+   "Milk for tea"
+  ]
+ ],
+ [
+  "Pantry",
+  [
+   "Gluten-free tamari (label must say gluten-free)",
+   "Sweet paprika, dried oregano, kasuri methi",
+   "Cumin, turmeric, coriander powder, black pepper, hing, mustard seeds",
+   "Cinnamon, cloves, a little garam masala",
+   "Black olives",
+   "Salt"
+  ]
+ ]
+];
   var R = [
+    {"id": "stuffedcap", "t": "Mexican stuffed capsicum", "n": "For four. Soak the rajma on Monday evening.", "i": ["4 large capsicums, halved, seeds out", "1 cup quinoa, 1 cup rajma (soaked overnight)", "1 onion, 3 garlic cloves, 2 tomatoes", "1 tsp cumin, 1 tsp sweet paprika, a little oregano, salt", "1 cup sweet corn, 200 g paneer crumbled, coriander, juice of 1 lemon", "Cashew crema: 1 cup soaked cashews, 1/2 cup water, lemon, salt"], "s": ["Cook the quinoa (15 min). Cook the rajma soft (Instant Pot 30 min).", "Bake the capsicum halves cut side up, 200 C, 10 min.", "Saute onion, garlic and tomato in a spoon of olive oil with cumin, paprika, oregano and salt. Add rajma, quinoa, corn, paneer, coriander and lemon.", "Fill the capsicums, top each with 2 spoons of crema, bake 15 min at 190 C.", "Serve with fresh salsa (tomato, onion, coriander, lemon, no chilli) and corn-cucumber salad."]},
+    {"id": "donburi", "t": "Ginger-tamari tofu donburi", "n": "For four. Swap: all paneer if there is no tofu.", "i": ["600 g firm tofu, pressed 15 min, cubed", "Sauce: 3 tbsp gluten-free tamari, 1 tbsp grated ginger, 1 garlic clove, juice of 1 lemon, 1 tbsp sesame oil, 1/2 cup water", "500 g palak or broccoli, 2 tbsp toasted sesame", "Cucumber and radish, thin slices, for a quick pickle", "Quinoa, 200 g paneer cubes, pumpkin seeds"], "s": ["Sear the tofu in a spoon of ghee until golden.", "Simmer the sauce 3 minutes and toss the tofu in it. No sugar.", "Wilt the greens in ghee and finish with sesame.", "Pickle: cucumber and radish in lemon, salt and a little ginger for 10 minutes.", "Bowl: quinoa, greens, tofu, seared paneer, pickle, pumpkin seeds on top."]},
     {"id": "gadogado", "t": "Gado-gado with seared tofu", "n": "For two; multiply by four for a full house. Swap: paneer for the tofu.", "i": ["300 g firm tofu, pressed and sliced", "2 cups vegetables: French beans, carrot, cabbage, cauliflower", "1 small sweet potato, boiled and sliced", "A handful of moong sprouts, steamed 2 minutes; cucumber slices", "Sauce: 4 tbsp plain peanut butter, 1 tsp tamarind pulp, juice of half a lemon, 1 tsp gluten-free tamari, a little grated ginger and garlic, warm water", "Olive oil, salt, roasted peanuts, coriander"], "s": ["Steam the beans, carrot, cabbage and cauliflower until just tender, about 5 minutes.", "Sear the tofu in olive oil until golden on both sides.", "Warm the sauce ingredients gently, adding water until it pours.", "Arrange the vegetables, sweet potato, sprouts, cucumber and tofu on a big plate.", "Pour the warm sauce over the top and finish with peanuts and coriander."]},
     {"id": "tagine", "t": "Moroccan chickpea tagine", "n": "For two; triple for a full house. Swap: any soft vegetable.", "i": ["1 cup boiled chickpeas", "1 carrot, 1 small sweet potato, 2 tomatoes, 1 onion", "Ginger, a little garlic, ghee", "1 tsp cumin, 1 tsp coriander powder, a pinch each of cinnamon and turmeric, salt", "Lemon, coriander, paneer cubes, yogurt, cooked amaranth"], "s": ["Saute the onion, ginger and garlic in ghee, then add the spices.", "Add the carrot, sweet potato, tomato, chickpeas, 1 cup water and salt.", "Instant Pot for 8 to 10 minutes.", "Finish with lemon and coriander. Serve on amaranth with paneer and yogurt."]},
     {"id": "lemongrass", "t": "Vietnamese lemongrass tofu bowl", "n": "For two; double for four. Swap: paneer if there is no firm tofu.", "i": ["400 g firm tofu, pressed and sliced", "2 stalks lemongrass (lili cha), soft inner part, very finely chopped", "3 garlic cloves, 1 tsp grated ginger", "1 tbsp gluten-free tamari, 2 tbsp olive oil", "1 carrot and 1 cucumber in thin strips, juice of 2 lemons, salt", "Cooked quinoa, shredded cabbage, mint, coriander, roasted peanuts"], "s": ["Mix the lemongrass, garlic, ginger, tamari and half the oil. Coat the tofu and rest 20 minutes.", "Toss the carrot and cucumber with the lemon juice and a pinch of salt, and leave to pickle.", "Sear the tofu in the rest of the oil until golden, about 3 minutes a side.", "Build the bowl: quinoa, cabbage, pickled vegetables, tofu, herbs and peanuts. Spoon the pickling juice over the top."]},
@@ -728,8 +938,8 @@ details .body p{margin:0;color:var(--muted)}
     panel.appendChild(h('div', null, [h('h2', { text: 'Shopping list' }), h('p', { class: 'sub', text: 'Tap to tick off. Choose organic or pesticide-free where you can. Check jars and cans: no added sugar, no seed oils, no gums in the coconut milk.' }), listEl(lists, key)]));
   }
 
-  week(document.getElementById('p-w1'), 'Monday 14 to Sunday 20 December', 'This week', 'A full house: seven lunches and seven early dinners, Saturday cooked at home. Protein is for one big adult plate.', W2, X2, L2, 'dm-w5', D2);
-  week(document.getElementById('p-w2'), 'Monday 21 to Sunday 27 December', 'Next week', 'A full house: seven lunches at home. Same food for the kids, with chilli on the side. Cook dals and stews in two batches if the pot is small. Buy fresh food in three lots: Sunday 20, Wednesday 23 and Friday 25.', W3, X3, L3, 'dm-w6', D3);
+  week(document.getElementById('p-w1'), 'Monday 21 to Sunday 27 December', 'This week', 'A full house: seven lunches at home. Same food for the kids, with chilli on the side. Cook dals and stews in two batches if the pot is small. Buy fresh food in three lots: Sunday 20, Wednesday 23 and Friday 25.', W3, X3, L3, 'dm-w6', D3);
+  week(document.getElementById('p-w2'), 'Monday 28 December to Sunday 3 January', 'Next week', 'Four at home: seven lunches, Saturday cooked at home, light dinners on Monday, Wednesday and Friday. New Year\'s Eve and New Year\'s Day are a little special. Buy fresh food in two lots: Sunday 27 and Thursday 31.', W4, X4, L4, 'dm-w7', D4);
 
   var rec = document.getElementById('p-rec');
   rec.appendChild(h('div', null, [h('h2', { text: 'Recipes for the new dishes' }), h('p', { class: 'sub', text: 'Quantities are for two. Dishes you already make are not listed. These are starting points, so taste and adjust.' })]));
