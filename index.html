@@ -18,7 +18,7 @@
   --accent:#e8a533; --accent-soft:#3a2c0f; --leaf:#7fc58f; --leaf-soft:#1f3a26; --chili:#ee8aa0; --chili-soft:#3b1b24; color-scheme:dark;
 }
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5;padding-inline:16px;padding-block:28px 56px}
-.wrap{max-width:720px;margin-inline:auto;display:flex;flex-direction:column;gap:28px}
+.wrap{max-width:960px;margin-inline:auto;display:flex;flex-direction:column;gap:28px}
 header h1{font-family:var(--display);font-weight:400;font-size:clamp(2rem,7vw,2.8rem);line-height:1.1;margin:6px 0 10px;text-wrap:balance}
 .kicker{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700}
 header p{color:var(--muted);margin:0;max-width:60ch}
@@ -72,6 +72,15 @@ details .body p{margin:0;color:var(--muted)}
 .fine{font-size:.85rem;color:var(--muted)}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media (max-width:420px){.day{grid-template-columns:54px minmax(0,1fr);gap:10px}}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.col{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-width:0}
+.col.fun{border-top:3px solid var(--accent)}
+.col.ind{border-top:3px solid var(--leaf)}
+.lab{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin-bottom:4px;color:var(--accent)}
+.col.ind .lab{color:var(--leaf)}
+.tag.treat{background:var(--chili-soft);color:var(--chili)}
+.col .link{margin-top:6px}
+@media (max-width:720px){.cols{grid-template-columns:minmax(0,1fr)}}
 
 .printbtn{font:inherit;font-weight:700;font-size:.92rem;padding:9px 16px;border-radius:99px;border:1px solid var(--accent);background:var(--accent-soft);color:var(--accent);cursor:pointer;margin-left:auto}
 .tabs button.printbtn{margin-left:auto;border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
@@ -116,7 +125,7 @@ details .body p{margin:0;color:var(--muted)}
 
   <section class="note">
     <h2>How the week works</h2>
-    <p>Menus run Monday to Sunday and arrive by Friday night for the following week, so you can order on the weekend. The two tabs cover Monday 14 to Sunday 20 December and Monday 21 to Sunday 27 December.</p>
+    <p>Menus run Monday to Sunday and arrive by Friday night for the following week, so you can order on the weekend. The two tabs cover Monday 21 to Sunday 27 December and Monday 28 December to Sunday 3 January. Every day has two choices, Fun and Indian.</p>
     <h2 style="margin-top:14px">Good to know</h2>
     <p>Every plate is built to be filling. New dishes have a recipe in the Recipes tab; dishes you already make do not.</p>
     <p class="fine" style="margin-top:10px">Protein is a rough estimate for one adult plate. A plan for the week, not a rule.</p>
@@ -569,6 +578,94 @@ details .body p{margin:0;color:var(--muted)}
  ]
 ];
 
+  /* ---------- Indian set for 21 to 27 Dec (matches each Fun meal) ---------- */
+  var I3 = [
+ {
+  "t": "Gujarati dal-bhat-shaak-rotla: tuver dal, a small bowl of rice, sev-tameta shaak, bajra rotla and kachumber",
+  "p": "Everyday Gujarati home food. Use roasted peanut crumble or home-made besan sev, not packet sev.",
+  "tag": "Gujarati", "cls": "guj", "pr": "38",
+  "low": "Low spice: green chilli on the side. Spicy option: red chilli in the dal tadka.",
+  "fill": "Dal, a sprouted moong usal and thick curd, with ghee on the rotla."
+ },
+ {
+  "t": "Chole with paneer cubes, a small bowl of rice, onion-cucumber salad and thick curd",
+  "p": "Punjabi comfort food, kept light.",
+  "tag": "Punjabi", "pr": "42",
+  "low": "Low spice: cumin, coriander and a pinch of black pepper, no chilli. Spicy option: green chilli and lemon at the table.",
+  "fill": "Chole and paneer together, curd beside, big salad first."
+ },
+ {
+  "t": "Paneer-vegetable manchurian with rice-noodle hakka and cabbage-spring onion salad",
+  "p": "Pan-seared, not deep-fried. Gluten-free tamari and rice noodles (check both labels).",
+  "tag": "Indo-Chinese", "pr": "36",
+  "low": "Low spice: ginger and garlic only, no green chilli. Spicy option: home-made chilli-garlic sauce on the side.",
+  "fill": "Paneer balls with a full plate of vegetable noodles and a sprinkle of peanuts."
+ },
+ {
+  "t": "Ringan olo with bajra rotla, moong dal, chaas and sprouts salad",
+  "p": "Smoky roasted brinjal mash, a winter classic.",
+  "tag": "Gujarati", "cls": "guj", "pr": "35",
+  "low": "Low spice: green chilli on the side. Spicy option: red chilli and extra garlic in the olo.",
+  "fill": "Moong dal, chaas and the sprouts salad, ghee on the rotla."
+ },
+ {
+  "t": "Paneer-tikka Frankies in besan-cheela wraps with mint chutney and kachumber",
+  "p": "Mumbai street-food roll made gluten-free. Juwar wraps work too.",
+  "tag": "Indian fun food", "pr": "40",
+  "low": "Low spice: mild tikka masala, chilli only in the chutney. Spicy option: green chutney with chilli.",
+  "fill": "Paneer and sprouts inside, thick curd on the side."
+ },
+ {
+  "t": "Handvo (rice-dal and lauki, pan-baked) with green chutney, thick curd and moong usal",
+  "p": "A crisp savoury Gujarati cake, naturally gluten-free.",
+  "tag": "Gujarati", "cls": "guj", "pr": "36",
+  "low": "Low spice: sesame and ginger, chilli on the side. Spicy option: red chilli tadka on top.",
+  "fill": "Dal-rich handvo with curd and the moong usal."
+ },
+ {
+  "t": "Pav bhaji treat: paneer-vegetable bhaji with juwar-millet pav and a cucumber salad",
+  "p": "Wheat pav is the treat. The gluten-free swap is juwar-flour pav, or the bhaji over quinoa-rice.",
+  "tag": "Street food treat", "cls": "treat", "pr": "32",
+  "low": "Low spice: mild bhaji masala, ghee instead of butter. Spicy option: green chilli and lemon on the side.",
+  "fill": "Paneer and peas in the bhaji, thick curd and a big salad."
+ }
+];
+  var DI3 = [
+ { "t": "Soft moong-dal khichdi with ghee and chaas", "p": "Gujarati comfort dinner.", "m": "Protein about 18 g." },
+ { "t": "Khaman dhokla with green chutney and thick curd", "p": "Steamed besan cake, light and soft.", "m": "Protein about 16 g." },
+ { "t": "Paneer bhurji with a small bajra rotla and cucumber", "p": "Mild, with ghee.", "m": "Protein about 22 g." }
+];
+  /* Indian-only shopping items (I), for 4 adults. Added as extra groups at the end so ticks on the Fun list stay put. */
+  var IL3 = [
+ ["I: Vegetables and greens (Indian menu only)", [
+   "I: Large brinjal for ringan olo, 2 (about 1 kg)",
+   "I: Lauki, 1 kg more (handvo)",
+   "I: Cabbage, 1 more, and spring onion, 2 bunches more (manchurian and hakka)",
+   "I: Peas, 300 g more, and beetroot, 2 more (pav bhaji)",
+   "I: Potato, 250 g, small (bhaji). Swap: more pumpkin or beetroot"
+ ]],
+ ["I: Grains and flours (Indian menu only)", [
+   "I: Bajra flour, 1 kg (rotla)",
+   "I: Rice, 1 kg (small portions; brown or red if you like)",
+   "I: Rice noodles, 400 g (check the label: rice only)",
+   "I: Besan, 500 g (dhokla, cheela wraps, sev; check the label)",
+   "I: Cornflour, 100 g (manchurian; label must say gluten-free)",
+   "I: Juwar flour, 500 g more (pav and wraps)"
+ ]],
+ ["I: Protein (Indian menu only)", [
+   "I: Paneer, 1.2 kg more",
+   "I: Chole (kabuli chana), 400 g more",
+   "I: Urad dal 150 g and chana dal 150 g (handvo). Toor and moong are already above",
+   "I: Roasted peanuts, 200 g (sev-tameta crumble, hakka)"
+ ]],
+ ["I: Dairy, oils and pantry (Indian menu only)", [
+   "I: Thick curd, 2 kg more (chaas, curd sides)",
+   "I: Whole spices: ajwain, fenugreek seeds, sesame. Grind your own bhaji masala; no packet masala mixes",
+   "I: Baking soda or fruit salt for dhokla and handvo (plain, no additives)"
+ ]]
+];
+  IL3.forEach(function (g) { L3.push(g); });
+
   /* ---------- recipes (new dishes only; serves 2) ---------- */
   var W4 = [
  {
@@ -801,7 +898,7 @@ details .body p{margin:0;color:var(--muted)}
   ];
 
   /* ---------- rendering ---------- */
-  function dayEl(x) {
+  function bodyEl(x) {
     var body = h('div', null, [h('h3', { text: x.t }), h('p', { text: x.p })]);
     if (!x.out) {
       body.appendChild(h('div', { class: 'tags' }, [h('span', { class: 'tag' + (x.cls ? ' ' + x.cls : ''), text: x.tag }), h('span', { class: 'meta', text: 'About ' + x.pr + ' g protein' })]));
@@ -814,7 +911,17 @@ details .body p{margin:0;color:var(--muted)}
         body.appendChild(h('div', { class: 'link' }, [a]));
       }
     }
-    return h('article', { class: 'day' + (x.out ? ' out' : '') }, [h('div', { class: 'date' }, [h('span', { text: x.d }), h('b', { text: x.n })]), body]);
+    return body;
+  }
+  function colEl(kind, label, inner) {
+    return h('div', { class: 'col ' + kind }, [h('div', { class: 'lab', text: label }), inner]);
+  }
+  function dayEl(x, ind) {
+    var date = h('div', { class: 'date' }, [h('span', { text: x.d }), h('b', { text: x.n })]);
+    if (ind && !x.out) {
+      return h('article', { class: 'day pair' }, [date, h('div', { class: 'cols' }, [colEl('fun', 'Fun', bodyEl(x)), colEl('ind', 'Indian', bodyEl(ind))])]);
+    }
+    return h('article', { class: 'day' + (x.out ? ' out' : '') }, [date, bodyEl(x)]);
   }
   function recLink(id) {
     var a = h('a', { role: 'button', tabindex: '0', text: 'See the recipe' });
@@ -827,7 +934,7 @@ details .body p{margin:0;color:var(--muted)}
   }
   /* where to buy: links built from the item name, shown only when switched on */
   function buyEl(item, group) {
-    var q = item.split(/[,(]/)[0].replace(/\s+/g, ' ').trim();
+    var q = item.replace(/^I:\s*/, '').split(/[,(]/)[0].replace(/\s+/g, ' ').trim();
     var fresh = /Vegetables|Dairy|Protein/.test(group);
     var qq = encodeURIComponent(q + (fresh ? ' organic' : ''));
     var d = h('div', { class: 'buy' });
@@ -931,14 +1038,20 @@ details .body p{margin:0;color:var(--muted)}
   function dinnerEl(x) {
     return h('div', { class: 'swap' }, [h('span', { class: 'tag', style: 'align-self:flex-start', text: x.d + ' ' + x.n }), h('h3', { text: x.t }), h('p', { text: x.p }), h('span', { class: 'meta', text: x.m })]);
   }
-  function week(panel, kicker, title, sub, days, extras, lists, key, dinners) {
-    panel.appendChild(h('div', null, [h('div', { class: 'kicker', text: kicker }), h('h2', { text: title }), h('p', { class: 'sub', text: sub }), h('div', { class: 'days' }, days.map(dayEl))]));
-    if (dinners) panel.appendChild(h('div', null, [h('h2', { text: 'Optional light dinners' }), h('p', { class: 'sub', text: 'Lunch is the main meal. If you want something in the evening, these are light, soft and mild. Eat early.' }), h('div', { class: 'swaps' }, dinners.map(dinnerEl))]));
+  function dinnerPairEl(x, y) {
+    var date = h('div', { class: 'date' }, [h('span', { text: x.d }), h('b', { text: x.n })]);
+    function din(d) { return h('div', null, [h('h3', { text: d.t }), h('p', { text: d.p }), h('span', { class: 'meta', text: d.m })]); }
+    return h('article', { class: 'day pair' }, [date, h('div', { class: 'cols' }, [colEl('fun', 'Fun', din(x)), colEl('ind', 'Indian', din(y))])]);
+  }
+  function week(panel, kicker, title, sub, days, extras, lists, key, dinners, indDays, indDinners) {
+    panel.appendChild(h('div', null, [h('div', { class: 'kicker', text: kicker }), h('h2', { text: title }), h('p', { class: 'sub', text: sub }), h('div', { class: 'days' }, days.map(function (x, i) { return dayEl(x, indDays && indDays[i]); }))]));
+    if (dinners && indDinners) panel.appendChild(h('div', null, [h('h2', { text: 'Optional light dinners' }), h('p', { class: 'sub', text: 'Lunch is the main meal. If you want something in the evening, these are light, soft and mild. Eat early. Fun or Indian, pick either.' }), h('div', { class: 'days' }, dinners.map(function (x, i) { return dinnerPairEl(x, indDinners[i]); }))]));
+    else if (dinners) panel.appendChild(h('div', null, [h('h2', { text: 'Optional light dinners' }), h('p', { class: 'sub', text: 'Lunch is the main meal. If you want something in the evening, these are light, soft and mild. Eat early.' }), h('div', { class: 'swaps' }, dinners.map(dinnerEl))]));
     panel.appendChild(h('div', null, [h('h2', { text: 'Three extras to pick from' }), h('p', { class: 'sub', text: 'Swap any of these in for a day you want something different. All are filling.' }), h('div', { class: 'swaps' }, extras.map(swapEl))]));
-    panel.appendChild(h('div', null, [h('h2', { text: 'Shopping list' }), h('p', { class: 'sub', text: 'Tap to tick off. Choose organic or pesticide-free where you can. Check jars and cans: no added sugar, no seed oils, no gums in the coconut milk.' }), listEl(lists, key)]));
+    panel.appendChild(h('div', null, [h('h2', { text: 'Shopping list' }), h('p', { class: 'sub', text: 'Tap to tick off. Choose organic or pesticide-free where you can. Check jars and cans: no added sugar, no seed oils, no gums in the coconut milk.' + (indDays ? ' Items marked I are only for the Indian menu: skip them if you cook only the Fun meals.' : '') }), listEl(lists, key)]));
   }
 
-  week(document.getElementById('p-w1'), 'Monday 21 to Sunday 27 December', 'This week', 'A full house: seven lunches at home. Same food for the kids, with chilli on the side. Cook dals and stews in two batches if the pot is small. Buy fresh food in three lots: Sunday 20, Wednesday 23 and Friday 25.', W3, X3, L3, 'dm-w6', D3);
+  week(document.getElementById('p-w1'), 'Monday 21 to Sunday 27 December', 'This week', 'Four at home: seven lunches, plus dinner on Monday, Wednesday and Friday. Shopping amounts are for a bigger group, so buy about half. Buy fresh food in three lots: Sunday 20, Wednesday 23 and Friday 25. Every day has two matching choices: Fun and Indian. Pick either one for any day.', W3, X3, L3, 'dm-w6', D3, I3, DI3);
   week(document.getElementById('p-w2'), 'Monday 28 December to Sunday 3 January', 'Next week', 'Four at home: seven lunches, Saturday cooked at home, light dinners on Monday, Wednesday and Friday. New Year\'s Eve and New Year\'s Day are a little special. Buy fresh food in two lots: Sunday 27 and Thursday 31.', W4, X4, L4, 'dm-w7', D4);
 
   var rec = document.getElementById('p-rec');
