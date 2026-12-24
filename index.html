@@ -897,6 +897,118 @@ details .body p{margin:0;color:var(--muted)}
     { id: 'cheela', t: 'Moong cheela with palak-paneer', n: 'A savoury pancake, gluten-free and high in protein.', i: ['1 cup whole or split moong, soaked 4 hours', 'Ginger, salt, a little water', 'Filling: 150 g paneer crumbled with chopped palak, cooked in ghee with jeera', 'Mint-lemon chutney, sprouts salad'], s: ['Blend the soaked moong with ginger, salt and a little water into a pourable batter.', 'Spread a ladle thinly on a hot greased pan and cook until golden on both sides.', 'Fill with the palak-paneer and fold. Serve with the chutney and salad.'] }
   ];
 
+  /* ---------- Indian set for 28 Dec to 3 Jan (matches each Fun meal) ---------- */
+  var I4 = [
+ {
+  "t": "Vaghareli moong khichdi with thin kadhi, tuver-lilva shaak, paneer-sprouts side and kachumber",
+  "p": "Gujarati comfort food, a good start to the week.",
+  "tag": "Gujarati", "cls": "guj", "pr": "38",
+  "low": "Low spice: green chilli and garlic chutney on the side.",
+  "fill": "Khichdi with kadhi, a paneer-sprouts side and ghee."
+ },
+ {
+  "t": "Rajma masala with half rice and half quinoa, paneer-cucumber raita and kachumber",
+  "p": "Punjabi rajma, kept light. Soak the rajma on Monday evening; the Fun stuffed capsicum uses it too.",
+  "tag": "Punjabi", "pr": "38",
+  "low": "Low spice: tomato, ginger, jeera and kasuri methi, no chilli powder. Spicy option: green chilli at the table.",
+  "fill": "Rajma and paneer raita together, big salad first."
+ },
+ {
+  "t": "Dudhi-chana dal shaak with bajra rotla and ghee, sprouted moong-tomato salad, chaas and garlic chutney",
+  "p": "Bottle gourd with chana dal, a Gujarati winter lunch. Juwar is the milder swap for bajra. If you cook the Fun Gujarati thali today, skip this one.",
+  "tag": "Gujarati", "cls": "guj", "pr": "36",
+  "low": "Low spice: a little green chilli. Spicy option: garlic chutney.",
+  "fill": "Add 60 g paneer cubes to the salad to reach about 40 g."
+ },
+ {
+  "t": "New Year's Eve: baked lauki-paneer kofta in tomato-cashew gravy with dal tadka, jeera quinoa-rice and beetroot-carrot salad",
+  "p": "Restaurant-style, but baked and with no cream. Cashew makes the gravy rich.",
+  "tag": "Punjabi, festive", "pr": "43",
+  "low": "Low spice: colour from tomato and paprika, not chilli. Spicy option: green chilli at the table.",
+  "fill": "Kofta and dal together, with a salad.",
+  "rec": "kofta"
+ },
+ {
+  "t": "New Year's Day: rice-urad dosa with paneer-vegetable masala filling, light sambar, coconut chutney and tomato-onion salad",
+  "p": "Soak the batter on Wednesday morning: 8 to 10 hours soak, then 8 hours to ferment.",
+  "tag": "South Indian", "pr": "36",
+  "low": "Low spice: no green chilli in the batter. Spicy option: chilli on the side.",
+  "fill": "Paneer-vegetable filling with sambar."
+ },
+ {
+  "t": "Gluten-free dal dhokli: juwar-besan dhokli simmered in tuver dal with peanuts, sprouted moong salad and yogurt",
+  "p": "A one-pot Gujarati classic. Gentle sweet-sour balance from lemon only.",
+  "tag": "Gujarati", "cls": "guj", "pr": "40",
+  "low": "Low spice: ginger and lemon. No sugar, no jaggery.",
+  "fill": "Dal and dhokli with peanuts, ghee on top.",
+  "rec": "dhokli"
+ },
+ {
+  "t": "Dabeli bowl: paneer, sprouts and peanut dabeli filling with pomegranate and green chutney, over cabbage-sprout salad or a small juwar roti",
+  "p": "Street food, no pav. Check the dabeli masala label for wheat.",
+  "tag": "Street food", "cls": "treat", "pr": "38",
+  "low": "Low spice: mild dabeli masala, a little green chutney.",
+  "fill": "Paneer, sprouts and peanuts, with thick yogurt on top.",
+  "rec": "dabeli"
+ }
+];
+  var DI4 = [
+ { "t": "Tameta-moong soup with ginger, cumin, ghee and a few paneer cubes", "p": "Light and warm.", "m": "Protein about 20 g." },
+ { "t": "Savoury moong-dal cheela (2) with mint yogurt and a small salad", "p": "Soft and mild.", "m": "Protein about 22 g." },
+ { "t": "Tomato-ginger rasam with a spoon of moong, a small bowl of rice and yogurt", "p": "Gentle South Indian soup.", "m": "Protein about 15 g." }
+];
+  var X4I = [
+ { "tag": "Indo-Chinese", "t": "Veg hakka rice noodles with paneer, mild sauce and gluten-free tamari", "p": "Check the noodle and tamari labels.", "m": "About 30 g protein. A filling swap for any day." },
+ { "tag": "Gujarati", "t": "Palak paneer with bajra rotla", "p": "A familiar favourite.", "m": "About 36 g protein. A filling swap for any day." },
+ { "tag": "Gujarati", "t": "Lilva-tuver shaak with juwar rotla, yogurt and a paneer side", "p": "Winter shaak.", "m": "About 38 g protein with the paneer. A filling swap for any day." }
+];
+  /* Indian-only shopping items (I) and top-ups for 28 Dec to 3 Jan. Added as extra groups at the end so ticks on the Fun list stay put. */
+  var IL4 = [
+ ["I: Vegetables and greens (Indian menu only)", [
+   "I: Dudhi (bottle gourd), 2 medium (chana dal shaak and kofta)",
+   "I: Pomegranate, 2. Swap: skip, or use grated beetroot",
+   "I: Green chillies, 100 g",
+   "I: Tomatoes, 1.5 kg more (4 kg in all)",
+   "I: Onions, 1 kg more (2.5 kg in all)",
+   "I: Coriander, 2 bunches more. Ginger, 100 g more. Garlic, 1 head more",
+   "I: Lemons, 4 more. Cabbage, 1 more. Carrots, 500 g more. Fresh coconut, 1 more"
+ ]],
+ ["I: Grains and flours (Indian menu only)", [
+   "I: Rice, short grain or basmati, 600 g (brown or red if you can find it; small portions)",
+   "I: Idli rice (dosa rice), 300 g",
+   "I: Urad dal, whole or split white, 150 g (dosa batter)",
+   "I: Juwar flour, 500 g more (dhokli, roti)",
+   "I: Besan, 300 g more (kofta, dhokli, cheela)",
+   "I: Quinoa, 300 g more",
+   "No wheat flour. Check the dabeli masala and any packaged chutney for wheat."
+ ]],
+ ["I: Protein (Indian menu only)", [
+   "I: Paneer, 1.5 kg more (3.5 kg in all, two lots)",
+   "I: Rajma, 300 g more. Chana dal, 250 g (new)",
+   "I: Split moong, 300 g more. Whole moong, 250 g more. Toor dal, 250 g more",
+   "I: Peanuts, 100 g more. Cashews, 100 g more"
+ ]],
+ ["I: Dairy and oils (Indian menu only)", [
+   "I: Thick yogurt, 2 kg more (curd for kadhi, chaas and raita)",
+   "I: Ghee, 250 g more",
+   "Make chaas at home from yogurt; no packaged chaas with additives"
+ ]],
+ ["I: Pantry (Indian menu only)", [
+   "I: Dabeli masala: one clean small packet (no wheat or fillers) or whole spices to make it",
+   "I: Tamarind, a small piece. Kokum or extra lemon",
+   "I: Fenugreek seeds, 1 spoon. Ajwain. Jeera",
+   "I: Rasam or sambar powder, a small packet (check the label)"
+ ]]
+];
+  IL4.forEach(function (g) { L4.push(g); });
+  var R4I = [
+    {"id": "kofta", "t": "Baked lauki-paneer kofta in tomato-cashew gravy (Indian)", "n": "For four. Baked, not fried. Serve with dal tadka and jeera quinoa-rice.", "i": ["500 g dudhi (lauki), grated and squeezed dry", "300 g paneer, grated", "3 spoons besan, 1 spoon ginger paste, coriander, salt, a pinch of garam masala", "Gravy: 2 spoons ghee, 1 onion, 3 garlic cloves, 1 inch ginger, 4 tomatoes, 1/2 cup soaked cashews, 1 spoon sweet paprika, 1 spoon coriander powder, salt", "Kasuri methi to finish"], "s": ["Mix the dudhi, paneer, besan, ginger, coriander, salt and garam masala. Shape 16 balls.", "Bake on a greased tray at 200 C for 25 minutes, turning once, until golden.", "Saute the onion, garlic, ginger and tomatoes in the ghee with the paprika, coriander and salt. Add the cashews, cool, blend smooth.", "Return to the pan with 1 cup water and simmer 8 minutes. Add kasuri methi.", "Add the kofta just before serving so they stay firm. About 43 g protein with the dal."]},
+    {"id": "dhokli", "t": "Gluten-free dal dhokli (Indian)", "n": "For four. Juwar dough is crumbly: a little warm water, and rolling between baking paper, helps.", "i": ["Dal: 1 cup tuver dal, turmeric, 1 spoon ghee, mustard, cumin, hing, curry leaves, 1/2 cup peanuts, ginger, lemon juice, salt, 2 cups water", "Dhokli: 1 cup juwar flour, 1/2 cup besan, 1 spoon ghee, turmeric, ajwain, salt, a little water"], "s": ["Pressure-cook the dal with turmeric. Temper in ghee with mustard, cumin, hing and curry leaves. Add the peanuts, ginger, lemon juice, salt and water. Keep it thin and simmering.", "Mix the dhokli ingredients to a firm dough. Roll thin and cut into diamonds.", "Drop into the simmering dal and cook 12 minutes, stirring gently. Add water if it gets thick.", "Serve with ghee on top and a big sprouted moong-tomato salad. About 40 g protein."]},
+    {"id": "dabeli", "t": "Dabeli bowl, no pav (Indian)", "n": "For four. Street-food flavour on a salad base.", "i": ["1 onion, 1 spoon ghee", "2 spoons dabeli masala (clean packet, or a home blend of coriander, cumin, fennel, cinnamon and clove)", "250 g paneer, crumbled", "1 cup sprouted moong, steamed", "1 small boiled sweet potato, mashed; salt, lemon", "Base: shredded cabbage and sprouts with lemon, or small warm juwar rotis", "Top: roasted peanuts, pomegranate, coriander, green chutney, thick yogurt"], "s": ["Saute the onion in ghee. Add the masala, paneer, sprouts, sweet potato, salt and lemon. Cook 5 minutes.", "Spoon over the cabbage-sprout salad or a small warm juwar roti.", "Top with peanuts, pomegranate, coriander, a spoon of green chutney and a spoon of yogurt. No sev, no pav. About 38 g protein."]}
+  ];
+  R4I.forEach(function (r) { R.push(r); });
+  X4I.forEach(function (x) { x.tag = 'Indian, ' + x.tag; X4.push(x); });
+
   /* ---------- rendering ---------- */
   function bodyEl(x) {
     var body = h('div', null, [h('h3', { text: x.t }), h('p', { text: x.p })]);
@@ -1047,12 +1159,20 @@ details .body p{margin:0;color:var(--muted)}
     panel.appendChild(h('div', null, [h('div', { class: 'kicker', text: kicker }), h('h2', { text: title }), h('p', { class: 'sub', text: sub }), h('div', { class: 'days' }, days.map(function (x, i) { return dayEl(x, indDays && indDays[i]); }))]));
     if (dinners && indDinners) panel.appendChild(h('div', null, [h('h2', { text: 'Optional light dinners' }), h('p', { class: 'sub', text: 'Lunch is the main meal. If you want something in the evening, these are light, soft and mild. Eat early. Fun or Indian, pick either.' }), h('div', { class: 'days' }, dinners.map(function (x, i) { return dinnerPairEl(x, indDinners[i]); }))]));
     else if (dinners) panel.appendChild(h('div', null, [h('h2', { text: 'Optional light dinners' }), h('p', { class: 'sub', text: 'Lunch is the main meal. If you want something in the evening, these are light, soft and mild. Eat early.' }), h('div', { class: 'swaps' }, dinners.map(dinnerEl))]));
-    panel.appendChild(h('div', null, [h('h2', { text: 'Three extras to pick from' }), h('p', { class: 'sub', text: 'Swap any of these in for a day you want something different. All are filling.' }), h('div', { class: 'swaps' }, extras.map(swapEl))]));
+    panel.appendChild(h('div', null, [h('h2', { text: extras.length > 3 ? 'Six extras to pick from (three Fun, three Indian)' : 'Three extras to pick from' }), h('p', { class: 'sub', text: 'Swap any of these in for a day you want something different. All are filling.' }), h('div', { class: 'swaps' }, extras.map(swapEl))]));
     panel.appendChild(h('div', null, [h('h2', { text: 'Shopping list' }), h('p', { class: 'sub', text: 'Tap to tick off. Choose organic or pesticide-free where you can. Check jars and cans: no added sugar, no seed oils, no gums in the coconut milk.' + (indDays ? ' Items marked I are only for the Indian menu: skip them if you cook only the Fun meals.' : '') }), listEl(lists, key)]));
   }
 
   week(document.getElementById('p-w1'), 'Monday 21 to Sunday 27 December', 'This week', 'Four at home: seven lunches, plus dinner on Monday, Wednesday and Friday. Shopping amounts are for a bigger group, so buy about half. Buy fresh food in three lots: Sunday 20, Wednesday 23 and Friday 25. Every day has two matching choices: Fun and Indian. Pick either one for any day.', W3, X3, L3, 'dm-w6', D3, I3, DI3);
-  week(document.getElementById('p-w2'), 'Monday 28 December to Sunday 3 January', 'Next week', 'Four at home: seven lunches, Saturday cooked at home, light dinners on Monday, Wednesday and Friday. New Year\'s Eve and New Year\'s Day are a little special. Buy fresh food in two lots: Sunday 27 and Thursday 31.', W4, X4, L4, 'dm-w7', D4);
+  week(document.getElementById('p-w2'), 'Monday 28 December to Sunday 3 January', 'Next week', 'Four at home: seven lunches, Saturday cooked at home, light dinners on Monday, Wednesday and Friday. New Year\'s Eve and New Year\'s Day are a little special. Buy fresh food in two lots: Sunday 27 and Thursday 31. Every day has two matching choices: Fun and Indian. Pick either one for any day.', W4, X4, L4, 'dm-w7', D4, I4, DI4);
+  document.getElementById('p-w2').appendChild(h('div', { class: 'note' }, [
+    h('h2', { text: 'Soak notes' }),
+    h('p', { text: 'Monday evening: soak the rajma. One batch serves both the Fun stuffed capsicum and the Indian rajma masala on Tuesday.' }),
+    h('p', { text: 'Wednesday morning: soak the dosa batter (rice and urad dal) for the Indian dosa on Friday. 8 to 10 hours to soak, then 8 hours to ferment.' }),
+    h('h2', { style: 'margin-top:14px', text: 'Two questions' }),
+    h('p', { text: 'Which day this week would you most like the Indian menu instead of the Fun menu? Is there a Gujarati dish you feel like that is missing?' }),
+    h('p', { text: 'Pav and dabeli are made with wheat. Sunday 3 January is a dabeli bowl with no pav. Should real pav be an occasional treat, or always use the swap?' })
+  ]));
 
   var rec = document.getElementById('p-rec');
   rec.appendChild(h('div', null, [h('h2', { text: 'Recipes for the new dishes' }), h('p', { class: 'sub', text: 'Quantities are for two. Dishes you already make are not listed. These are starting points, so taste and adjust.' })]));
